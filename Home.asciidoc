@@ -1,5 +1,0 @@
-http://lyriarte.github.com/gllimpx[gllimpx] (gl-less implementation of x3d) is a fallback to display x3d models on a web page without webgl support. 
-
-* license: http://www.opensource.org/licenses/bsd-license.php[BSD]
-* https://github.com/lyriarte/gllimpx[sources]
-* http://lyriarte.github.com/gllimpx[live demo]
